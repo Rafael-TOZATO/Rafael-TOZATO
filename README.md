@@ -1,15 +1,12 @@
 <p align="center">
-  <img src="banner-animado.gif" alt="Rafael Ornelas Tozato - Banner Institucional Animado" width="100%">
+  <img src="Gemini_Generated_Gif_ugn9nnugn9nnugn9.gif" alt="Rafael Ornelas Tozato - Banner Institucional Animado" width="100%">
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Status-Ativo-success?style=for-the-badge&logo=git" alt="Status">
-  <img src="https://img.shields.io/badge/Branch%20Protection-Active-success?style=for-the-badge&logo=github" alt="Branch Protection">
-  <a href="https://github.com/Rafael-TOZATO/tozato-ai-core/security"><img src="https://img.shields.io/badge/Secret%20Protection-Enabled-success?style=for-the-badge&logo=github" alt="Secret Protection"></a>
-  <img src="https://img.shields.io/badge/Qualidade-ISO%209001-blue?style=for-the-badge&logo=checkmarx&logoColor=white" alt="ISO 9001">
-  <img src="https://img.shields.io/badge/Governan%C3%A7a-Ind%C3%BAstria%204.0-orange?style=for-the-badge&logo=databricks&logoColor=white" alt="Indústria 4.0">
-  <img src="https://img.shields.io/badge/React%20%26%20TypeScript-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React & TypeScript">
-  <img src="https://img.shields.io/badge/Data%20Analytics-IA%20Aplicada-purple?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Data Analytics">
+  <img src="https://img.shields.io/badge/Qualidade-ISO%209001-blue?style=flat-square" alt="ISO 9001">
+  <img src="https://img.shields.io/badge/Governan%C3%A7a-Ind%C3%BAstria%204.0-d97706?style=flat-square" alt="Indústria 4.0">
+  <img src="https://img.shields.io/badge/Data%20Analytics-IA%20Aplicada-6d28d9?style=flat-square" alt="Data Analytics & IA Aplicada">
+  <img src="https://img.shields.io/badge/React_%26_TypeScript-Frontend-1f2937?style=flat-square" alt="React & TypeScript">
 </p>
 
 ## Rafael Ornelas Tozato ##
