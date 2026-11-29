@@ -9,7 +9,11 @@
   <img src="https://img.shields.io/badge/React_%26_TypeScript-Frontend-1f2937?style=flat-square" alt="React & TypeScript">
 </p>
 
-📄 **Currículo Oficial:** [Visualizar / Baixar em PDF](Curriculo_Rafael_Ornelas_Tozato_Executivo%20%281%29.pdf)
+<p align="center">
+  <a href="Curr%C3%ADculo_Rafael_Ornelas_Tozato_Executivo.pdf">
+    <img src="https://img.shields.io/badge/Curr%C3%ADculo%20Oficial-Baixar%20PDF-E5D3B3?style=for-the-badge&labelColor=F5EFE6&color=D8C3A5&logo=adobeacrobatreader&logoColor=1F2937" alt="Currículo Oficial — Baixar PDF">
+  </a>
+</p>
 
 ## Rafael Ornelas Tozato ##
 ## Especialista em Garantia da Qualidade & Governança Industrial | Desenvolvedor Full-Stack & Data Analytics (IA Aplicada)
