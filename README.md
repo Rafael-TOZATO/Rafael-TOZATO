@@ -9,6 +9,8 @@
   <img src="https://img.shields.io/badge/React_%26_TypeScript-Frontend-1f2937?style=flat-square" alt="React & TypeScript">
 </p>
 
+📄 **Currículo Oficial:** [Visualizar / Baixar em PDF](Curriculo_Rafael_Ornelas_Tozato.pdf)
+
 ## Rafael Ornelas Tozato ##
 ## Especialista em Garantia da Qualidade & Governança Industrial | Desenvolvedor Full-Stack & Data Analytics (IA Aplicada)
 
