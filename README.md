@@ -80,4 +80,4 @@ Atualmente, dedico minha jornada à convergência entre a robustez dos processos
 
 📬 **CONTACT**
 * **E-mail:**<br>ornelas.tozato@gmail.com
-* 
+  
