@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="Curriculo_Rafael_Ornelas_Tozato_Executivo%20%281%29.pdf">
+  <a href="Currículo_Executivo_Rafael_Ornelas_Tozato.pdf">
     <img src="https://img.shields.io/badge/Curr%C3%ADculo-Executivo%20(PDF)-007ACC?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Currículo Executivo em PDF">
   </a>
 </p>
@@ -80,4 +80,3 @@ Atualmente, dedico minha jornada à convergência entre a robustez dos processos
 
 📬 **CONTACT**
 * **E-mail:**<br>ornelas.tozato@gmail.com
-  
