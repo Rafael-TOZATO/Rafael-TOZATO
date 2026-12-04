@@ -3,18 +3,18 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Qualidade-ISO%209001-1E3A8A?style=for-the-badge&logo=checkmarx&logoColor=white" alt="ISO 9001">
-  <img src="https://img.shields.io/badge/Governan%C3%A7a-Ind%C3%BAstria%204.0-B45309?style=for-the-badge&logo=databricks&logoColor=white" alt="Indústria 4.0">
-  <img src="https://img.shields.io/badge/Data%20Analytics-IA%20Aplicada-4C1D95?style=for-the-badge" alt="Data Analytics & IA Aplicada">
-  <img src="https://img.shields.io/badge/React%20%26%20TypeScript-Frontend-0F766E?style=for-the-badge&logo=typescript&logoColor=white" alt="React & TypeScript">
+  <img src="https://img.shields.io/badge/Qualidade-ISO%209001-0284C7?style=flat-square&labelColor=F5EFE6&logo=checkmarx&logoColor=0284C7" alt="ISO 9001">
+  <img src="https://img.shields.io/badge/Governan%C3%A7a-Ind%C3%BAstria%204.0-D97706?style=flat-square&labelColor=F5EFE6&logo=databricks&logoColor=D97706" alt="Indústria 4.0">
+  <img src="https://img.shields.io/badge/Data%20Analytics-IA%20Aplicada-7C3AED?style=flat-square&labelColor=F5EFE6" alt="Data Analytics & IA Aplicada">
+  <img src="https://img.shields.io/badge/React%20%26%20TypeScript-Frontend-0D9488?style=flat-square&labelColor=F5EFE6&logo=typescript&logoColor=0D9488" alt="React & TypeScript">
 </p>
 
 <p align="center">
-  <a href="Currículo_Executivo_Rafael_Ornelas_Tozato.pdf">
-    <img src="https://img.shields.io/badge/Curr%C3%ADculo%20Executivo-PDF%20Oficial-0A66C2?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Currículo Executivo em PDF">
+  <a href="Curr%C3%ADculo_Executivo_Rafael_Ornelas_Tozato%20(1).pdf">
+    <img src="https://img.shields.io/badge/Curr%C3%ADculo-Executivo%20PDF-1D4ED8?style=for-the-badge&labelColor=F5EFE6&logo=adobeacrobatreader&logoColor=1D4ED8" alt="Currículo Executivo em PDF">
   </a>
   <a href="https://rafael-tozato-hub.vercel.app/">
-    <img src="https://img.shields.io/badge/Professional%20Technical-Hub-047857?style=for-the-badge&logo=vercel&logoColor=white" alt="Professional Technical Hub">
+    <img src="https://img.shields.io/badge/Professional%20Technical-Hub-B45309?style=for-the-badge&labelColor=F5EFE6&logo=vercel&logoColor=B45309" alt="Professional Technical Hub">
   </a>
 </p>
 
