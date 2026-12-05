@@ -1,85 +1,76 @@
 <p align="center">
-  <img src="Gemini_Generated_Gif_ugn9nnugn9nnugn9.gif" alt="Rafael Ornelas Tozato — Banner Institucional Animado" title="Rafael Ornelas Tozato" width="100%">
+  <img src="banner-professional-technical-hub.gif" alt="Portfólio Técnico e Engenharia 4.0" width="100%">
 </p>
+
+<h1 align="center">Portfólio Técnico · Qualidade 4.0 & IA Aplicada</h1>
+<p align="center">Garantia da Qualidade · Governança 4.0 · Engenharia de Software · Dados · IA Aplicada</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Qualidade-ISO%209001-0284C7?style=flat-square&labelColor=F5EFE6&logo=checkmarx&logoColor=0284C7" alt="ISO 9001">
-  <img src="https://img.shields.io/badge/Governan%C3%A7a-Ind%C3%BAstria%204.0-D97706?style=flat-square&labelColor=F5EFE6&logo=databricks&logoColor=D97706" alt="Indústria 4.0">
-  <img src="https://img.shields.io/badge/Data%20Analytics-IA%20Aplicada-7C3AED?style=flat-square&labelColor=F5EFE6" alt="Data Analytics & IA Aplicada">
-  <img src="https://img.shields.io/badge/React%20%26%20TypeScript-Frontend-0D9488?style=flat-square&labelColor=F5EFE6&logo=typescript&logoColor=0D9488" alt="React & TypeScript">
+  <a href="https://rafael-tozato-hub.vercel.app/"><img src="https://img.shields.io/badge/Hub_Profissional-Acessar-E2E8F0?style=flat-square&logo=vercel&logoColor=1E293B&labelColor=F8FAFC" alt="Hub Profissional"></a>
+  <a href="Curr%C3%ADculo_Executivo_Rafael_Ornelas_Tozato.pdf"><img src="https://img.shields.io/badge/Curr%C3%ADculo_Executivo-PDF-DCFCE7?style=flat-square&logo=adobeacrobatreader&logoColor=166534&labelColor=F0FDF4" alt="Currículo Executivo"></a>
+  <a href="https://www.linkedin.com/in/rafaeltozato81"><img src="https://img.shields.io/badge/LinkedIn-Perfil-E0F2FE?style=flat-square&logo=linkedin&logoColor=0369A1&labelColor=F0F9FF" alt="LinkedIn"></a>
+  <a href="https://www.agensi.io/creators/rafael-ornelas-tozato"><img src="https://img.shields.io/badge/Agensi.io-Creator-FEF3C7?style=flat-square&logoColor=92400E&labelColor=FFFBEB" alt="Agensi.io"></a>
+  <a href="https://medium.com/@ornelas.tozato"><img src="https://img.shields.io/badge/Medium-Artigos-F3E8FF?style=flat-square&logo=medium&logoColor=6B21A8&labelColor=FAF5FF" alt="Medium"></a>
+  <a href="mailto:ornelas.tozato@gmail.com"><img src="https://img.shields.io/badge/E--mail-Contato-E2E8F0?style=flat-square&logo=gmail&logoColor=334155&labelColor=F8FAFC" alt="E-mail"></a>
 </p>
 
-<p align="center">
-  <a href="Curr%C3%ADculo_Executivo_Rafael_Ornelas_Tozato%20.pdf">
-    <img src="https://img.shields.io/badge/Curr%C3%ADculo-Executivo%20PDF-1D4ED8?style=for-the-badge&labelColor=F5EFE6&logo=adobeacrobatreader&logoColor=1D4ED8" alt="Currículo Executivo em PDF">
-  </a>
-  <a href="https://rafael-tozato-hub.vercel.app/">
-    <img src="https://img.shields.io/badge/Professional%20Technical-Hub-B45309?style=for-the-badge&labelColor=F5EFE6&logo=vercel&logoColor=B45309" alt="Professional Technical Hub">
-  </a>
-</p>
+## Visão geral
 
-# Rafael Ornelas Tozato
+Hub central de projetos, aplicações e entregas técnicas conectando Qualidade Industrial e P&D à Governança 4.0, Engenharia de Software, Dados e Inteligência Artificial aplicada.
 
-## Especialista em Garantia da Qualidade & Governança Industrial | Desenvolvedor Full-Stack & Data Analytics (IA Aplicada)
-
-Minha trajetória profissional de mais de 20 anos é fundamentada no rigor da Gestão da Qualidade, com sólida experiência na otimização de processos produtivos, redução de desperdícios e garantia da excelência operacional em ambientes industriais de alta complexidade.
-
-Acredito que a maturidade técnica, aliada à capacidade de análise crítica, é o que sustenta decisões de negócio sólidas.
-
-Atualmente, dedico minha jornada à convergência entre a robustez dos processos industriais e a engenharia de software moderna. Utilizo inteligência artificial e ferramentas de ponta para transformar dados brutos em soluções digitais completas — desenvolvendo desde dashboards executivos de BI até aplicações web funcionais prontas para produção.
-
-## 🛠️ Core Competencies & Tech Stack
-
-- **Engenharia de Software & Web:** React, TypeScript, Tailwind CSS, shadcn/ui e Single Page Applications (SPA/PWA).
-- **Desenvolvimento Agilizado & Cloud:** v0 (Vercel), Lovable, Deploy Contínuo (CI/CD) e arquiteturas otimizadas em nuvem.
-- **Data Analytics & BI:** Inteligência Financeira, Modelagem de KPIs, Dashboards Interativos e Análise de Dados Corporativos.
-- **Gestão Industrial & Qualidade:** Governança de Processos, Garantia da Qualidade, Melhoria Contínua e Indústria 4.0.
-
-## ✍️ Publicações & Artigos (Medium)
+## Projetos e publicações em destaque
 
 ### Governança 4.0, Risco & Qualidade
-- [Como Arquitetar Pipelines de Detecção de Fraudes em Pagamentos em Tempo Real com Governança](https://medium.com/@ornelas.tozato/como-arquitetar-pipelines-de-detec%C3%A7%C3%A3o-de-fraudes-em-pagamentos-em-tempo-real-com-governan%C3%A7a-e-ed0bc6315590?sharedUserId=ornelas.tozato)
-- [Da Visibilidade à Autonomia: Como Agentes de IA Autônomos Estão Redefinindo a Governança 4.0](https://medium.com/@ornelas.tozato/da-visibilidade-%C3%A0-autonomia-como-agentes-de-ia-aut%C3%B4nomos-est%C3%A3o-redefinindo-a-governan%C3%A7a-4-0-cc4a42546137?sharedUserId=ornelas.tozato)
-- [Dado É o Novo Reagente do Processo](https://medium.com/@ornelas.tozato/dado-%C3%A9-o-novo-reagente-do-processo-c8f65783353e?sharedUserId=ornelas.tozato)
-- [Da Bancada à Engenharia 4.0](https://medium.com/@ornelas.tozato/da-bancada-%C3%A0-engenharia-4-0-28547dca5779?sharedUserId=ornelas.tozato)
+
+- **Governança da Qualidade 4.0** — Qualidade preditiva, governança de processos, rastreabilidade e Quality Gates<br>
+  <a href="https://github.com/Rafael-TOZATO/governanca-qualidade-4.0"><img src="https://img.shields.io/badge/Reposit%C3%B3rio-Abrir-E2E8F0?style=flat-square&logo=github&logoColor=1E293B&labelColor=F8FAFC" alt="Repositório Governança da Qualidade 4.0"></a>
+- **Como Arquitetar Pipelines de Detecção de Fraudes em Pagamentos em Tempo Real com Governança**<br>
+  <a href="https://medium.com/@ornelas.tozato/como-arquitetar-pipelines-de-detec%C3%A7%C3%A3o-de-fraudes-em-pagamentos-em-tempo-real-com-governan%C3%A7a-e-ed0bc6315590?sharedUserId=ornelas.tozato"><img src="https://img.shields.io/badge/Artigo-Ler_no_Medium-F3E8FF?style=flat-square&logo=medium&logoColor=6B21A8&labelColor=FAF5FF" alt="Ler artigo no Medium"></a>
+- **Da Visibilidade à Autonomia: Como Agentes de IA Autônomos Estão Redefinindo a Governança 4.0**<br>
+  <a href="https://medium.com/@ornelas.tozato/da-visibilidade-%C3%A0-autonomia-como-agentes-de-ia-aut%C3%B4nomos-est%C3%A3o-redefinindo-a-governan%C3%A7a-4-0-cc4a42546137?sharedUserId=ornelas.tozato"><img src="https://img.shields.io/badge/Artigo-Ler_no_Medium-F3E8FF?style=flat-square&logo=medium&logoColor=6B21A8&labelColor=FAF5FF" alt="Ler artigo no Medium"></a>
+- **Dado É o Novo Reagente do Processo**<br>
+  <a href="https://medium.com/@ornelas.tozato/dado-%C3%A9-o-novo-reagente-do-processo-c8f65783353e?sharedUserId=ornelas.tozato"><img src="https://img.shields.io/badge/Artigo-Ler_no_Medium-F3E8FF?style=flat-square&logo=medium&logoColor=6B21A8&labelColor=FAF5FF" alt="Ler artigo no Medium"></a>
+- **Da Bancada à Engenharia 4.0**<br>
+  <a href="https://medium.com/@ornelas.tozato/da-bancada-%C3%A0-engenharia-4-0-28547dca5779?sharedUserId=ornelas.tozato"><img src="https://img.shields.io/badge/Artigo-Ler_no_Medium-F3E8FF?style=flat-square&logo=medium&logoColor=6B21A8&labelColor=FAF5FF" alt="Ler artigo no Medium"></a>
 
 ### IA Aplicada, Agentes & Grafos
-- [Arquitetura de Agentes de IA e Protocolos de Contexto (MCP): Do Conceito à Implementação](https://medium.com/@ornelas.tozato/arquitetura-de-agentes-de-ia-e-protocolos-de-contexto-mcp-do-conceito-%C3%A0-implementa%C3%A7%C3%A3o-5b63bfb323be?sharedUserId=ornelas.tozato)
-- [Desliguei a Internet, Meu Agente de IA Continuou Programando](https://medium.com/@ornelas.tozato/desliguei-a-internet-meu-agente-de-ia-continuou-programando-6882fa10b74a?sharedUserId=ornelas.tozato)
-- [SoundGraph: Recomendação de Músicas Explicável com Grafos no Neo4j](https://medium.com/@ornelas.tozato/soundgraph-recomenda%C3%A7%C3%A3o-de-m%C3%BAsicas-explic%C3%A1vel-com-grafos-no-neo4j-665be1f8082f?sharedUserId=ornelas.tozato)
+
+- **Tozato AI Core** — Hub de engenharia e assistente híbrido com Next.js, TypeScript e Ollama<br>
+  <a href="https://github.com/Rafael-TOZATO/tozato-ai-core"><img src="https://img.shields.io/badge/Reposit%C3%B3rio-Abrir-E2E8F0?style=flat-square&logo=github&logoColor=1E293B&labelColor=F8FAFC" alt="Repositório Tozato AI Core"></a>
+  <a href="https://tozato-ai-core.vercel.app/"><img src="https://img.shields.io/badge/Aplica%C3%A7%C3%A3o-Acessar-E0F2FE?style=flat-square&logo=vercel&logoColor=0369A1&labelColor=F0F9FF" alt="Aplicação Tozato AI Core"></a>
+- **Recomendação com Neo4j** — Modelagem de relacionamentos em grafos e consultas Cypher<br>
+  <a href="https://github.com/Rafael-TOZATO/recomendacao-musicas-neo4j"><img src="https://img.shields.io/badge/Reposit%C3%B3rio-Abrir-E2E8F0?style=flat-square&logo=github&logoColor=1E293B&labelColor=F8FAFC" alt="Repositório Recomendação com Neo4j"></a>
+- **Arquitetura de Agentes de IA e Protocolos de Contexto (MCP): Do Conceito à Implementação**<br>
+  <a href="https://medium.com/@ornelas.tozato/arquitetura-de-agentes-de-ia-e-protocolos-de-contexto-mcp-do-conceito-%C3%A0-implementa%C3%A7%C3%A3o-5b63bfb323be?sharedUserId=ornelas.tozato"><img src="https://img.shields.io/badge/Artigo-Ler_no_Medium-F3E8FF?style=flat-square&logo=medium&logoColor=6B21A8&labelColor=FAF5FF" alt="Ler artigo no Medium"></a>
+- **Desliguei a Internet, Meu Agente de IA Continuou Programando**<br>
+  <a href="https://medium.com/@ornelas.tozato/desliguei-a-internet-meu-agente-de-ia-continuou-programando-6882fa10b74a?sharedUserId=ornelas.tozato"><img src="https://img.shields.io/badge/Artigo-Ler_no_Medium-F3E8FF?style=flat-square&logo=medium&logoColor=6B21A8&labelColor=FAF5FF" alt="Ler artigo no Medium"></a>
+- **SoundGraph: Recomendação de Músicas Explicável com Grafos no Neo4j**<br>
+  <a href="https://medium.com/@ornelas.tozato/soundgraph-recomenda%C3%A7%C3%A3o-de-m%C3%BAsicas-explic%C3%A1vel-com-grafos-no-neo4j-665be1f8082f?sharedUserId=ornelas.tozato"><img src="https://img.shields.io/badge/Artigo-Ler_no_Medium-F3E8FF?style=flat-square&logo=medium&logoColor=6B21A8&labelColor=FAF5FF" alt="Ler artigo no Medium"></a>
 
 ### Dados, Business Intelligence & Aplicações com IA
-- [De Planilhas Estáticas a Agent Skills: Como Estruturar BI e Monetizar Engenharia na Agensi](https://medium.com/@ornelas.tozato/de-planilhas-est%C3%A1ticas-a-agent-skills-como-estruturar-bi-e-monetizar-engenharia-na-agensi-36305ec4faf5?sharedUserId=ornelas.tozato)
-- [Modelagem Dimensional com Power BI: Do Zero ao Star Schema (Projeto Financial Sample)](https://medium.com/@ornelas.tozato/modelagem-dimensional-com-power-bi-do-zero-ao-star-schema-projeto-financial-sample-beb044e37996?sharedUserId=ornelas.tozato)
-- [Do Relatório Executivo ao Processamento de Dados: A Evolução Prática no Power BI](https://medium.com/@ornelas.tozato/do-relat%C3%B3rio-executivo-ao-processamento-de-dados-a-evolu%C3%A7%C3%A3o-pr%C3%A1tica-no-power-bi-79828e90ea68?sharedUserId=ornelas.tozato)
-- [FinanCIA: Como Criei um App de Organização de Finanças Pessoais Usando Vibe Coding e IA](https://medium.com/@ornelas.tozato/financia-como-criei-um-app-de-organiza%C3%A7%C3%A3o-de-finan%C3%A7as-pessoais-usando-vibe-coding-e-ia-84fa1863ec3d?sharedUserId=ornelas.tozato)
-- [Trilha IBM DIO](https://medium.com/@ornelas.tozato/trilha-ibm-dio-f0e0dde7734d?sharedUserId=ornelas.tozato)
 
-<p align="center">
-  <b>Engenharia Química | Garantia da Qualidade | Governança 4.0</b>
-</p>
+- **Atlas Sales Intelligence** — Inteligência comercial orientada a dados no ecossistema Agensi.io<br>
+  <a href="https://www.agensi.io/creators/rafael-ornelas-tozato"><img src="https://img.shields.io/badge/Agensi.io-Acessar-FEF3C7?style=flat-square&logoColor=92400E&labelColor=FFFBEB" alt="Acessar no Agensi.io"></a>
+- **Aurora BI** — Dashboard interativo de indicadores financeiros e comerciais<br>
+  <a href="https://github.com/Rafael-TOZATO/aurora-bi-dio"><img src="https://img.shields.io/badge/Reposit%C3%B3rio-Abrir-E2E8F0?style=flat-square&logo=github&logoColor=1E293B&labelColor=F8FAFC" alt="Repositório Aurora BI"></a>
+  <a href="https://aurora-bi-dio.lovable.app"><img src="https://img.shields.io/badge/Demo-Acessar-E0F2FE?style=flat-square&logoColor=0369A1&labelColor=F0F9FF" alt="Demo Aurora BI"></a>
+- **Pipeline de Pagamentos** — PostgreSQL/Neon, Debezium CDC, Avro, Kafka e Flink SQL<br>
+  <a href="https://github.com/Rafael-TOZATO/pipeline-pagamentos"><img src="https://img.shields.io/badge/Reposit%C3%B3rio-Abrir-E2E8F0?style=flat-square&logo=github&logoColor=1E293B&labelColor=F8FAFC" alt="Repositório Pipeline de Pagamentos"></a>
+- **Cobranças Inteligentes** — Automação n8n com Google Sheets, regras de elegibilidade e Gmail<br>
+  <a href="https://github.com/Rafael-TOZATO/n8n-cobrancas-inteligentes"><img src="https://img.shields.io/badge/Reposit%C3%B3rio-Abrir-E2E8F0?style=flat-square&logo=github&logoColor=1E293B&labelColor=F8FAFC" alt="Repositório Cobranças Inteligentes"></a>
+- **ATS Resume Generator** — Análise e otimização de currículos para sistemas de triagem ATS<br>
+  <a href="https://github.com/Rafael-TOZATO/ats-resume-generator-dio"><img src="https://img.shields.io/badge/Reposit%C3%B3rio-Abrir-E2E8F0?style=flat-square&logo=github&logoColor=1E293B&labelColor=F8FAFC" alt="Repositório ATS Resume Generator"></a>
+- **De Planilhas Estáticas a Agent Skills: Como Estruturar BI e Monetizar Engenharia na Agensi**<br>
+  <a href="https://medium.com/@ornelas.tozato/de-planilhas-est%C3%A1ticas-a-agent-skills-como-estruturar-bi-e-monetizar-engenharia-na-agensi-36305ec4faf5?sharedUserId=ornelas.tozato"><img src="https://img.shields.io/badge/Artigo-Ler_no_Medium-F3E8FF?style=flat-square&logo=medium&logoColor=6B21A8&labelColor=FAF5FF" alt="Ler artigo no Medium"></a>
+- **Modelagem Dimensional com Power BI: Do Zero ao Star Schema (Projeto Financial Sample)**<br>
+  <a href="https://medium.com/@ornelas.tozato/modelagem-dimensional-com-power-bi-do-zero-ao-star-schema-projeto-financial-sample-beb044e37996?sharedUserId=ornelas.tozato"><img src="https://img.shields.io/badge/Artigo-Ler_no_Medium-F3E8FF?style=flat-square&logo=medium&logoColor=6B21A8&labelColor=FAF5FF" alt="Ler artigo no Medium"></a>
+- **Do Relatório Executivo ao Processamento de Dados: A Evolução Prática no Power BI**<br>
+  <a href="https://medium.com/@ornelas.tozato/do-relat%C3%B3rio-executivo-ao-processamento-de-dados-a-evolu%C3%A7%C3%A3o-pr%C3%A1tica-no-power-bi-79828e90ea68?sharedUserId=ornelas.tozato"><img src="https://img.shields.io/badge/Artigo-Ler_no_Medium-F3E8FF?style=flat-square&logo=medium&logoColor=6B21A8&labelColor=FAF5FF" alt="Ler artigo no Medium"></a>
+- **FinanCIA: Como Criei um App de Organização de Finanças Pessoais Usando Vibe Coding e IA**<br>
+  <a href="https://medium.com/@ornelas.tozato/financia-como-criei-um-app-de-organiza%C3%A7%C3%A3o-de-finan%C3%A7as-pessoais-usando-vibe-coding-e-ia-84fa1863ec3d?sharedUserId=ornelas.tozato"><img src="https://img.shields.io/badge/Artigo-Ler_no_Medium-F3E8FF?style=flat-square&logo=medium&logoColor=6B21A8&labelColor=FAF5FF" alt="Ler artigo no Medium"></a>
+- **Trilha IBM DIO**<br>
+  <a href="https://medium.com/@ornelas.tozato/trilha-ibm-dio-f0e0dde7734d?sharedUserId=ornelas.tozato"><img src="https://img.shields.io/badge/Artigo-Ler_no_Medium-F3E8FF?style=flat-square&logo=medium&logoColor=6B21A8&labelColor=FAF5FF" alt="Ler artigo no Medium"></a>
 
-## 📬 CONTATOS E PERFIS
+## Stack
 
-💻 **PROJECTS & PORTFOLIOS**
-- **App Ecosystem / Dev Hub:**<br>https://tozato-ai-core.vercel.app
-- **Rafael Tozato | Hub Profissional:**<br>https://rafael-tozato-hub.vercel.app
-
-🧩 **AGENSI.IO**
-- **Creator:**<br>https://www.agensi.io/creators/rafael-ornelas-tozato
-
-🐙 **CODES & REPOSITORIES**
-- **GitHub:**<br>https://github.com/Rafael-TOZATO
-
-✍️ **ARTICLES & PUBLICATIONS**
-- **Medium:**<br>https://medium.com/@ornelas.tozato
-- **DEV Community:**<br>https://dev.to/rafaeltozato
-
-🪟 **MICROSOFT LEARN**
-- **Perfil:**<br>https://learn.microsoft.com/pt-br/users/rafaelornelastozato-2209
-
-💼 **LINKEDIN**
-- **Perfil Profissional:**<br>https://www.linkedin.com/in/rafaeltozato81
-
-📬 **CONTACT**
-- **E-mail:**<br>ornelas.tozato@gmail.com
+Next.js · React · TypeScript · Python · Power BI · SQL · Neo4j · n8n · Kafka · Flink SQL · Ollama · GitHub Actions · Vercel
