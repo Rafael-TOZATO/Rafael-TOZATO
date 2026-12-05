@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="Curr%C3%ADculo_Executivo_Rafael_Ornelas_Tozato%20(1).pdf">
+  <a href="Curr%C3%ADculo_Executivo_Rafael_Ornelas_Tozato%20.pdf">
     <img src="https://img.shields.io/badge/Curr%C3%ADculo-Executivo%20PDF-1D4ED8?style=for-the-badge&labelColor=F5EFE6&logo=adobeacrobatreader&logoColor=1D4ED8" alt="Currículo Executivo em PDF">
   </a>
   <a href="https://rafael-tozato-hub.vercel.app/">
