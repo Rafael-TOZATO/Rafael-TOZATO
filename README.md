@@ -17,56 +17,46 @@
   <a href="mailto:ornelas.tozato@gmail.com"><img src="https://img.shields.io/badge/E--mail-Contato-FECDD3?style=for-the-badge&logo=gmail&logoColor=881337&labelColor=FFF1F2" alt="E-mail"></a>
 </p>
 
----
+### `01` · Posicionamento & Entrega
 
-### `01` · Foco & Entrega
+Atuação na interseção entre **Qualidade Industrial, P&D, Governança 4.0, Engenharia de Software, Dados e IA Aplicada** — estruturando processos auditáveis, pipelines de dados em tempo real, arquiteturas híbridas de IA (Privacy-First / Offline-First) e controles técnicos com rastreabilidade.
 
-Atuação na interseção entre **Qualidade Industrial, P&D, Governança 4.0, Engenharia de Software, Dados e IA Aplicada** — estruturando processos auditáveis, pipelines de dados em tempo real, dashboards analíticos e soluções com agentes de IA com rastreabilidade e controle técnico.
+### `02` · Projetos Principais
 
----
-
-### `02` · Projetos em Destaque
-
-| Projeto | Escopo Técnico | Acesso |
+| Projeto | Escopo & Arquitetura | Acesso |
 | :--- | :--- | :--- |
-| **Governança da Qualidade 4.0** | Qualidade preditiva, governança de processos, rastreabilidade e Quality Gates | <a href="https://github.com/Rafael-TOZATO/governanca-qualidade-4.0"><img src="https://img.shields.io/badge/Reposit%C3%B3rio-Abrir-CBD5E1?style=flat-square&logo=github&logoColor=0F172A&labelColor=F8FAFC" alt="Repositório"></a> |
-| **Tozato AI Core** | Hub de engenharia, validações técnicas e assistente híbrido com Next.js, TypeScript e Ollama | <a href="https://github.com/Rafael-TOZATO/tozato-ai-core"><img src="https://img.shields.io/badge/Reposit%C3%B3rio-Abrir-CBD5E1?style=flat-square&logo=github&logoColor=0F172A&labelColor=F8FAFC" alt="Repositório"></a> <a href="https://tozato-ai-core.vercel.app/"><img src="https://img.shields.io/badge/Aplica%C3%A7%C3%A3o-Acessar-BFDBFE?style=flat-square&logo=vercel&logoColor=1E3A8A&labelColor=EFF6FF" alt="Aplicação"></a> |
-| **Aurora BI** | Dashboard interativo de indicadores financeiros e comerciais com React, TypeScript e Tailwind CSS | <a href="https://github.com/Rafael-TOZATO/aurora-bi-dio"><img src="https://img.shields.io/badge/Reposit%C3%B3rio-Abrir-CBD5E1?style=flat-square&logo=github&logoColor=0F172A&labelColor=F8FAFC" alt="Repositório"></a> <a href="https://aurora-bi-dio.lovable.app"><img src="https://img.shields.io/badge/Demo-Acessar-BFDBFE?style=flat-square&logo=vercel&logoColor=1E3A8A&labelColor=EFF6FF" alt="Demo"></a> |
-| **Pipeline de Pagamentos** | Streaming em tempo real com PostgreSQL/Neon, Debezium CDC, Avro, Kafka e Flink SQL | <a href="https://github.com/Rafael-TOZATO/pipeline-pagamentos"><img src="https://img.shields.io/badge/Reposit%C3%B3rio-Abrir-CBD5E1?style=flat-square&logo=github&logoColor=0F172A&labelColor=F8FAFC" alt="Repositório"></a> |
-| **Atlas Sales Intelligence** | Inteligência comercial orientada a dados e apoio analítico no ecossistema Agensi.io | <a href="https://www.agensi.io/creators/rafael-ornelas-tozato"><img src="https://img.shields.io/badge/Agensi.io-Acessar-FDE68A?style=flat-square&logoColor=78350F&labelColor=FFFBEB" alt="Agensi.io"></a> |
+| **Governança da Qualidade 4.0** | Qualidade preditiva, governança de processos, rastreabilidade e Quality Gates | <a href="https://github.com/Rafael-TOZATO/governanca-qualidade-4.0"><img src="https://img.shields.io/badge/Reposit%C3%B3rio-Abrir-CBD5E1?style=flat-square&logo=github&logoColor=0F172A&labelColor=F8FAFC" alt="Repositório Governança da Qualidade 4.0"></a> |
+| **Tozato AI Core** | Arquitetura híbrida Next.js + TypeScript (Vercel Edge) e inferência local Ollama (Qwen3.5 9B) | <a href="https://github.com/Rafael-TOZATO/tozato-ai-core"><img src="https://img.shields.io/badge/Reposit%C3%B3rio-Abrir-CBD5E1?style=flat-square&logo=github&logoColor=0F172A&labelColor=F8FAFC" alt="Repositório Tozato AI Core"></a> <a href="https://tozato-ai-core.vercel.app/"><img src="https://img.shields.io/badge/Aplica%C3%A7%C3%A3o-Acessar-BFDBFE?style=flat-square&logo=vercel&logoColor=1E3A8A&labelColor=EFF6FF" alt="Aplicação Tozato AI Core"></a> |
+| **Pipeline de Pagamentos** | Streaming em tempo real com PostgreSQL/Neon, Debezium CDC, Avro, Kafka e Flink SQL | <a href="https://github.com/Rafael-TOZATO/pipeline-pagamentos"><img src="https://img.shields.io/badge/Reposit%C3%B3rio-Abrir-CBD5E1?style=flat-square&logo=github&logoColor=0F172A&labelColor=F8FAFC" alt="Repositório Pipeline de Pagamentos"></a> <a href="https://www.agensi.io/skills/real-time-payment-fraud-detection-streaming"><img src="https://img.shields.io/badge/Skill-Agensi.io-FDE68A?style=flat-square&logoColor=78350F&labelColor=FFFBEB" alt="Skill Agensi.io"></a> |
+| **Aurora BI** | Painel executivo interativo de inteligência financeira e comercial com React, TypeScript e Power BI | <a href="https://github.com/Rafael-TOZATO/aurora-bi-dio"><img src="https://img.shields.io/badge/Reposit%C3%B3rio-Abrir-CBD5E1?style=flat-square&logo=github&logoColor=0F172A&labelColor=F8FAFC" alt="Repositório Aurora BI"></a> <a href="https://aurora-bi-dio.lovable.app"><img src="https://img.shields.io/badge/Demo-Acessar-BFDBFE?style=flat-square&logo=vercel&logoColor=1E3A8A&labelColor=EFF6FF" alt="Demo Aurora BI"></a> |
+| **Atlas Sales Intelligence** | Ecossistema de inteligência comercial e análise de vendas orientado a dados | <a href="https://www.agensi.io/creators/rafael-ornelas-tozato"><img src="https://img.shields.io/badge/Creator-Agensi.io-FDE68A?style=flat-square&logoColor=78350F&labelColor=FFFBEB" alt="Agensi.io"></a> |
 
----
+### `03` · Publicações Técnicas Selecionadas
 
-### `03` · Artigos em Destaque
-
-- **Como Arquitetar Pipelines de Detecção de Fraudes em Pagamentos em Tempo Real com Governança**<br>
+- **Como Arquitetar Pipelines de Detecção de Fraudes em Pagamentos em Tempo Real com Governança e Quality Gates**<br>
   <a href="https://medium.com/@ornelas.tozato/como-arquitetar-pipelines-de-detec%C3%A7%C3%A3o-de-fraudes-em-pagamentos-em-tempo-real-com-governan%C3%A7a-e-ed0bc6315590?sharedUserId=ornelas.tozato"><img src="https://img.shields.io/badge/Artigo-Ler_no_Medium-E9D5FF?style=flat-square&logo=medium&logoColor=581C87&labelColor=FAF5FF" alt="Ler artigo no Medium"></a>
-- **Da Visibilidade à Autonomia: Como Agentes de IA Autônomos Estão Redefinindo a Governança 4.0**<br>
+- **Da Visibilidade à Autonomia: Como Agentes de IA Autônomos Estão Redefinindo a Governança 4.0 no Chão de Fábrica**<br>
   <a href="https://medium.com/@ornelas.tozato/da-visibilidade-%C3%A0-autonomia-como-agentes-de-ia-aut%C3%B4nomos-est%C3%A3o-redefinindo-a-governan%C3%A7a-4-0-cc4a42546137?sharedUserId=ornelas.tozato"><img src="https://img.shields.io/badge/Artigo-Ler_no_Medium-E9D5FF?style=flat-square&logo=medium&logoColor=581C87&labelColor=FAF5FF" alt="Ler artigo no Medium"></a>
+- **Governança 4.0 na Indústria Química: da Qualidade Reativa à Gestão Inteligente**<br>
+  <a href="https://medium.com/@ornelas.tozato/governan%C3%A7a-4-0-na-ind%C3%BAstria-qu%C3%ADmica-da-qualidade-reativa-%C3%A0-gest%C3%A3o-inteligente-ed6839c60b82?sharedUserId=ornelas.tozato"><img src="https://img.shields.io/badge/Artigo-Ler_no_Medium-E9D5FF?style=flat-square&logo=medium&logoColor=581C87&labelColor=FAF5FF" alt="Ler artigo no Medium"></a>
 - **Arquitetura de Agentes de IA e Protocolos de Contexto (MCP): Do Conceito à Implementação**<br>
   <a href="https://medium.com/@ornelas.tozato/arquitetura-de-agentes-de-ia-e-protocolos-de-contexto-mcp-do-conceito-%C3%A0-implementa%C3%A7%C3%A3o-5b63bfb323be?sharedUserId=ornelas.tozato"><img src="https://img.shields.io/badge/Artigo-Ler_no_Medium-E9D5FF?style=flat-square&logo=medium&logoColor=581C87&labelColor=FAF5FF" alt="Ler artigo no Medium"></a>
+- **Desliguei a Internet. Meu Agente de IA Continuou Programando**<br>
+  <a href="https://medium.com/@ornelas.tozato/desliguei-a-internet-meu-agente-de-ia-continuou-programando-6882fa10b74a?sharedUserId=ornelas.tozato"><img src="https://img.shields.io/badge/Artigo-Ler_no_Medium-E9D5FF?style=flat-square&logo=medium&logoColor=581C87&labelColor=FAF5FF" alt="Ler artigo no Medium"></a>
+- **Dado é o Novo Reagente do Processo**<br>
+  <a href="https://medium.com/@ornelas.tozato/dado-%C3%A9-o-novo-reagente-do-processo-c8f65783353e?sharedUserId=ornelas.tozato"><img src="https://img.shields.io/badge/Artigo-Ler_no_Medium-E9D5FF?style=flat-square&logo=medium&logoColor=581C87&labelColor=FAF5FF" alt="Ler artigo no Medium"></a>
+- **Da Bancada à Engenharia 4.0: Como Estruturei e Centralizei Meu Ecossistema de Portfólio em Next.js e Vercel**<br>
+  <a href="https://medium.com/@ornelas.tozato/da-bancada-%C3%A0-engenharia-4-0-28547dca5779?sharedUserId=ornelas.tozato"><img src="https://img.shields.io/badge/Artigo-Ler_no_Medium-E9D5FF?style=flat-square&logo=medium&logoColor=581C87&labelColor=FAF5FF" alt="Ler artigo no Medium"></a>
+- **SoundGraph: Recomendação de Músicas Explicável com Grafos no Neo4j**<br>
+  <a href="https://medium.com/@ornelas.tozato/soundgraph-recomenda%C3%A7%C3%A3o-de-m%C3%BAsicas-explic%C3%A1vel-com-grafos-no-neo4j-665be1f8082f?sharedUserId=ornelas.tozato"><img src="https://img.shields.io/badge/Artigo-Ler_no_Medium-E9D5FF?style=flat-square&logo=medium&logoColor=581C87&labelColor=FAF5FF" alt="Ler artigo no Medium"></a>
+- **Aurora BI: Construindo um Painel Executivo de Inteligência Financeira**<br>
+  <a href="https://medium.com/@ornelas.tozato/aurora-bi-construindo-um-painel-executivo-de-intelig%C3%AAncia-financeira-6d876879f5c8?sharedUserId=ornelas.tozato"><img src="https://img.shields.io/badge/Artigo-Ler_no_Medium-E9D5FF?style=flat-square&logo=medium&logoColor=581C87&labelColor=FAF5FF" alt="Ler artigo no Medium"></a>
+- **De Planilhas Estáticas a Agent Skills: Como Estruturar BI e Monetizar Engenharia na Agensi**<br>
+  <a href="https://medium.com/@ornelas.tozato/de-planilhas-est%C3%A1ticas-a-agent-skills-como-estruturar-bi-e-monetizar-engenharia-na-agensi-36305ec4faf5?sharedUserId=ornelas.tozato"><img src="https://img.shields.io/badge/Artigo-Ler_no_Medium-E9D5FF?style=flat-square&logo=medium&logoColor=581C87&labelColor=FAF5FF" alt="Ler artigo no Medium"></a>
+- **Modelagem Dimensional com Power BI: Do Zero ao Star Schema (Projeto Financial Sample)**<br>
+  <a href="https://medium.com/@ornelas.tozato/modelagem-dimensional-com-power-bi-do-zero-ao-star-schema-projeto-financial-sample-beb044e37996?sharedUserId=ornelas.tozato"><img src="https://img.shields.io/badge/Artigo-Ler_no_Medium-E9D5FF?style=flat-square&logo=medium&logoColor=581C87&labelColor=FAF5FF" alt="Ler artigo no Medium"></a>
 
----
+### `04` · Credenciais & Stack
 
-### `04` · Qualificações & Stack
-
-<p>
-  <img src="https://img.shields.io/badge/ISO_9001-Qualidade-E2E8F0?style=flat-square&labelColor=F8FAFC" alt="ISO 9001">
-  <img src="https://img.shields.io/badge/Lean_Six_Sigma-Green_Belt-DCFCE7?style=flat-square&labelColor=F0FDF4" alt="Lean Six Sigma Green Belt">
-  <img src="https://img.shields.io/badge/Neo4j-Certified_Professional-E0F2FE?style=flat-square&logo=neo4j&logoColor=0369A1&labelColor=F0F9FF" alt="Neo4j Certified Professional">
-  <img src="https://img.shields.io/badge/Governance_4.0-Quality_Gates_%26_CI%2FCD-FEF3C7?style=flat-square&logo=githubactions&logoColor=92400E&labelColor=FFFBEB" alt="Governance 4.0">
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/Next.js-F8FAFC?style=flat-square&logo=nextdotjs&logoColor=0F172A" alt="Next.js">
-  <img src="https://img.shields.io/badge/React-F0F9FF?style=flat-square&logo=react&logoColor=0369A1" alt="React">
-  <img src="https://img.shields.io/badge/TypeScript-EFF6FF?style=flat-square&logo=typescript&logoColor=1D4ED8" alt="TypeScript">
-  <img src="https://img.shields.io/badge/Python-FEFCE8?style=flat-square&logo=python&logoColor=A16207" alt="Python">
-  <img src="https://img.shields.io/badge/Power_BI-FFFBEB?style=flat-square&logo=powerbi&logoColor=B45309" alt="Power BI">
-  <img src="https://img.shields.io/badge/PostgreSQL-F0F9FF?style=flat-square&logo=postgresql&logoColor=0369A1" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/Neo4j-F0F9FF?style=flat-square&logo=neo4j&logoColor=0369A1" alt="Neo4j">
-  <img src="https://img.shields.io/badge/Kafka_%26_Flink-F8FAFC?style=flat-square&logo=apachekafka&logoColor=0F172A" alt="Kafka & Flink">
-  <img src="https://img.shields.io/badge/n8n-FFF1F2?style=flat-square&logo=n8n&logoColor=BE123C" alt="n8n">
-  <img src="https://img.shields.io/badge/Ollama-F8FAFC?style=flat-square&logo=ollama&logoColor=0F172A" alt="Ollama">
-  <img src="https://img.shields.io/badge/Vercel-F8FAFC?style=flat-square&logo=vercel&logoColor=0F172A" alt="Vercel">
-</p>
+- **Certificações & Pesquisa:** Microsoft Foundry Agentic Engineer · Neo4j Certified Professional · Bootcamp IBM Bob (IA Empresarial) · Confluent Cloud & Apache Kafka · RAG com ChromaDB, LlamaIndex & Python · Lean Six Sigma · Pesquisa Indústria 5.0 (UNINOVE)
+- **Tecnologias:** Next.js · React · TypeScript · Python · Power BI · PostgreSQL · MySQL · Azure · Neo4j · Kafka · Flink SQL · n8n · Ollama · GitHub Actions · Vercel
