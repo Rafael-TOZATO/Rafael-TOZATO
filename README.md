@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner-professional-technical-hub.gif" alt="Portfólio Técnico e Engenharia 4.0" width="100%">
+  <img src="Gemini_Generated_Gif_ugn9nnugn9nnugn9.gif" alt="Portfólio Técnico e Engenharia 4.0" width="100%">
 </p>
 
 <h1 align="center">Portfólio Técnico · Qualidade 4.0 & IA Aplicada</h1>
@@ -72,5 +72,8 @@ Hub central de projetos, aplicações e entregas técnicas conectando Qualidade 
   <a href="https://medium.com/@ornelas.tozato/trilha-ibm-dio-f0e0dde7734d?sharedUserId=ornelas.tozato"><img src="https://img.shields.io/badge/Artigo-Ler_no_Medium-F3E8FF?style=flat-square&logo=medium&logoColor=6B21A8&labelColor=FAF5FF" alt="Ler artigo no Medium"></a>
 
 ## Stack
+
+Next.js · React · TypeScript · Python · Power BI · SQL · Neo4j · n8n · Kafka · Flink SQL · Ollama · GitHub Actions · Vercel
+ack
 
 Next.js · React · TypeScript · Python · Power BI · SQL · Neo4j · n8n · Kafka · Flink SQL · Ollama · GitHub Actions · Vercel
