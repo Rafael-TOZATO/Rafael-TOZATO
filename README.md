@@ -58,7 +58,8 @@ Atuação na interseção entre **Qualidade Industrial, P&D, Governança 4.0, En
   <a href="https://medium.com/@ornelas.tozato/modelagem-dimensional-com-power-bi-do-zero-ao-star-schema-projeto-financial-sample-beb044e37996?sharedUserId=ornelas.tozato"><img src="https://img.shields.io/badge/Artigo-Ler_no_Medium-E9D5FF?style=flat-square&logo=medium&logoColor=581C87&labelColor=FAF5FF" alt="Ler artigo no Medium"></a>
 
 <p align="center">
-  <img src="banner-stacks-tecnologias-animado.gif"
-       alt="Rafael Tozato | Stacks e Tecnologias"
-       width="100%">
+  <img
+    src="./banner-stacks-tecnologias-animado.gif"
+    alt="Rafael Tozato | Stacks e Tecnologias"
+    width="100%">
 </p>
