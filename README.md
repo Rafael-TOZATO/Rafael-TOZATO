@@ -17,11 +17,11 @@
   <a href="mailto:ornelas.tozato@gmail.com"><img src="https://img.shields.io/badge/E--mail-Contato-FECDD3?style=for-the-badge&logo=gmail&logoColor=881337&labelColor=FFF1F2" alt="E-mail"></a>
 </p>
 
-### `01` · Posicionamento & Entrega
+### Posicionamento & Entrega
 
 Atuação na interseção entre **Qualidade Industrial, P&D, Governança 4.0, Engenharia de Software, Dados e IA Aplicada** — estruturando processos auditáveis, pipelines de dados em tempo real, arquiteturas híbridas de IA (Privacy-First / Offline-First) e controles técnicos com rastreabilidade.
 
-### `02` · Projetos Principais
+### Projetos Principais
 
 | Projeto | Escopo & Arquitetura | Acesso |
 | :--- | :--- | :--- |
@@ -32,7 +32,7 @@ Atuação na interseção entre **Qualidade Industrial, P&D, Governança 4.0, En
 | **Atlas Sales Intelligence** | Dashboard interativo de KPIs de vendas em React e TypeScript para gestão estratégica | <a href="https://github.com/Rafael-TOZATO/insights-playground-52"><img src="https://img.shields.io/badge/Reposit%C3%B3rio-Abrir-CBD5E1?style=flat-square&logo=github&logoColor=0F172A&labelColor=F8FAFC" alt="Repositório Atlas Sales Intelligence"></a> <a href="https://www.agensi.io/skills/atlas-sales-intelligence-dashboard-de-kpis-de-vendas"><img src="https://img.shields.io/badge/Agensi.io-Acessar-BFDBFE?style=flat-square&logoColor=1E3A8A&labelColor=EFF6FF" alt="Skill Atlas Sales Intelligence"></a> |
 | **Aurora BI** | Painel executivo interativo de inteligência financeira e comercial com React, TypeScript e Power BI | <a href="https://github.com/Rafael-TOZATO/aurora-bi-dio"><img src="https://img.shields.io/badge/Reposit%C3%B3rio-Abrir-CBD5E1?style=flat-square&logo=github&logoColor=0F172A&labelColor=F8FAFC" alt="Repositório Aurora BI"></a> <a href="https://aurora-bi-dio.lovable.app"><img src="https://img.shields.io/badge/Demo-Acessar-BFDBFE?style=flat-square&logo=vercel&logoColor=1E3A8A&labelColor=EFF6FF" alt="Demo Aurora BI"></a> |
 
-### `03` · Publicações Técnicas Selecionadas
+### Publicações Técnicas Selecionadas
 
 - **Como Arquitetar Pipelines de Detecção de Fraudes em Pagamentos em Tempo Real com Governança e Quality Gates**<br>
   <a href="https://medium.com/@ornelas.tozato/como-arquitetar-pipelines-de-detec%C3%A7%C3%A3o-de-fraudes-em-pagamentos-em-tempo-real-com-governan%C3%A7a-e-ed0bc6315590?sharedUserId=ornelas.tozato"><img src="https://img.shields.io/badge/Artigo-Ler_no_Medium-E9D5FF?style=flat-square&logo=medium&logoColor=581C87&labelColor=FAF5FF" alt="Ler artigo no Medium"></a>
@@ -57,7 +57,7 @@ Atuação na interseção entre **Qualidade Industrial, P&D, Governança 4.0, En
 - **Modelagem Dimensional com Power BI: Do Zero ao Star Schema (Projeto Financial Sample)**<br>
   <a href="https://medium.com/@ornelas.tozato/modelagem-dimensional-com-power-bi-do-zero-ao-star-schema-projeto-financial-sample-beb044e37996?sharedUserId=ornelas.tozato"><img src="https://img.shields.io/badge/Artigo-Ler_no_Medium-E9D5FF?style=flat-square&logo=medium&logoColor=581C87&labelColor=FAF5FF" alt="Ler artigo no Medium"></a>
 
-### `04` · Credenciais & Stack
+### Credenciais & Stack
 
 - **Certificações & Pesquisa:** Microsoft Foundry Agentic Engineer · Neo4j Certified Professional · Bootcamp IBM Bob (IA Empresarial) · Confluent Cloud & Apache Kafka · RAG com ChromaDB, LlamaIndex & Python · Lean Six Sigma · Pesquisa Indústria 5.0 (UNINOVE)
 - **Tecnologias:** Next.js · React · TypeScript · Python · Power BI · PostgreSQL · MySQL · Azure · Neo4j · Kafka · Flink SQL · n8n · Ollama · GitHub Actions · Vercel
