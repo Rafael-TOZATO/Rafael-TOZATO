@@ -57,19 +57,8 @@ Atuação na interseção entre **Qualidade Industrial, P&D, Governança 4.0, En
 - **Modelagem Dimensional com Power BI: Do Zero ao Star Schema (Projeto Financial Sample)**<br>
   <a href="https://medium.com/@ornelas.tozato/modelagem-dimensional-com-power-bi-do-zero-ao-star-schema-projeto-financial-sample-beb044e37996?sharedUserId=ornelas.tozato"><img src="https://img.shields.io/badge/Artigo-Ler_no_Medium-E9D5FF?style=flat-square&logo=medium&logoColor=581C87&labelColor=FAF5FF" alt="Ler artigo no Medium"></a>
 
-### Credenciais & Pesquisa
-
-| Categoria | Selos & Certificações |
-| :--- | :--- |
-| **IA, Agentes & RAG** | <img src="https://img.shields.io/badge/Microsoft_Foundry-Agentic_Engineer-BFDBFE?style=flat-square&logo=microsoft&logoColor=1E3A8A&labelColor=EFF6FF" alt="Microsoft Foundry Agentic Engineer"> <img src="https://img.shields.io/badge/IBM_Bob-IA_Empresarial-BFDBFE?style=flat-square&logo=ibm&logoColor=1E3A8A&labelColor=EFF6FF" alt="Bootcamp IBM Bob"> <img src="https://img.shields.io/badge/RAG_Architecture-ChromaDB_%7C_LlamaIndex-BFDBFE?style=flat-square&logo=python&logoColor=1E3A8A&labelColor=EFF6FF" alt="RAG com ChromaDB e LlamaIndex"> |
-| **Dados & Streaming** | <img src="https://img.shields.io/badge/Neo4j-Certified_Professional-BAE6FD?style=flat-square&logo=neo4j&logoColor=0C4A6E&labelColor=F0F9FF" alt="Neo4j Certified Professional"> <img src="https://img.shields.io/badge/Confluent_Cloud-Apache_Kafka-BAE6FD?style=flat-square&logo=apachekafka&logoColor=0C4A6E&labelColor=F0F9FF" alt="Confluent Cloud e Apache Kafka"> |
-| **Qualidade & Indústria 5.0** | <img src="https://img.shields.io/badge/Lean_Six_Sigma-Qualidade_&_Processos-BBF7D0?style=flat-square&logoColor=14532D&labelColor=F0FDF4" alt="Lean Six Sigma"> <img src="https://img.shields.io/badge/Pesquisa_Acad%C3%AAmica-Ind%C3%BAstria_5.0_(UNINOVE)-BBF7D0?style=flat-square&logoColor=14532D&labelColor=F0FDF4" alt="Pesquisa Indústria 5.0 UNINOVE"> |
-
-### Stack Tecnológica
-
-| Domínio | Tecnologias & Ferramentas |
-| :--- | :--- |
-| **IA & Automação** | <img src="https://img.shields.io/badge/Ollama-Local_LLM-E9D5FF?style=flat-square&logo=ollama&logoColor=581C87&labelColor=FAF5FF" alt="Ollama"> <img src="https://img.shields.io/badge/n8n-Workflow_Automation-E9D5FF?style=flat-square&logo=n8n&logoColor=581C87&labelColor=FAF5FF" alt="n8n"> <img src="https://img.shields.io/badge/Python-Data_&_AI-E9D5FF?style=flat-square&logo=python&logoColor=581C87&labelColor=FAF5FF" alt="Python"> |
-| **Dados, Streaming & BI** | <img src="https://img.shields.io/badge/Apache_Kafka-Streaming-BAE6FD?style=flat-square&logo=apachekafka&logoColor=0C4A6E&labelColor=F0F9FF" alt="Apache Kafka"> <img src="https://img.shields.io/badge/Flink_SQL-Stream_Processing-BAE6FD?style=flat-square&logo=apacheflink&logoColor=0C4A6E&labelColor=F0F9FF" alt="Flink SQL"> <img src="https://img.shields.io/badge/PostgreSQL-Database-BAE6FD?style=flat-square&logo=postgresql&logoColor=0C4A6E&labelColor=F0F9FF" alt="PostgreSQL"> <img src="https://img.shields.io/badge/MySQL-Database-BAE6FD?style=flat-square&logo=mysql&logoColor=0C4A6E&labelColor=F0F9FF" alt="MySQL"> <img src="https://img.shields.io/badge/Neo4j-Graph_DB-BAE6FD?style=flat-square&logo=neo4j&logoColor=0C4A6E&labelColor=F0F9FF" alt="Neo4j"> <img src="https://img.shields.io/badge/Power_BI-Analytics-BAE6FD?style=flat-square&logo=powerbi&logoColor=0C4A6E&labelColor=F0F9FF" alt="Power BI"> |
-| **Engenharia Web** | <img src="https://img.shields.io/badge/Next.js-Framework-BFDBFE?style=flat-square&logo=nextdotjs&logoColor=1E3A8A&labelColor=EFF6FF" alt="Next.js"> <img src="https://img.shields.io/badge/React-Frontend-BFDBFE?style=flat-square&logo=react&logoColor=1E3A8A&labelColor=EFF6FF" alt="React"> <img src="https://img.shields.io/badge/TypeScript-Language-BFDBFE?style=flat-square&logo=typescript&logoColor=1E3A8A&labelColor=EFF6FF" alt="TypeScript"> |
-| **Cloud & DevOps** | <img src="https://img.shields.io/badge/Microsoft_Azure-Cloud-CBD5E1?style=flat-square&logo=microsoftazure&logoColor=0F172A&labelColor=F8FAFC" alt="Azure"> <img src="https://img.shields.io/badge/Vercel-Edge_Deploy-CBD5E1?style=flat-square&logo=vercel&logoColor=0F172A&labelColor=F8FAFC" alt="Vercel"> <img src="https://img.shields.io/badge/GitHub_Actions-CI%2FCD-CBD5E1?style=flat-square&logo=githubactions&logoColor=0F172A&labelColor=F8FAFC" alt="GitHub Actions"> |
+<p align="center">
+  <img src="banner-stacks-tecnologias-animado.gif"
+       alt="Rafael Tozato | Stacks e Tecnologias"
+       width="100%">
+</p>
